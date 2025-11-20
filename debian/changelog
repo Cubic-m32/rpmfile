@@ -1,0 +1,5 @@
+rpmfile (2.1.0-1) UNRELEASED; urgency=medium
+
+  * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+
+ -- Arduinum <arduinum628-trixie@unknown>  Thu, 20 Nov 2025 19:36:28 +0300
