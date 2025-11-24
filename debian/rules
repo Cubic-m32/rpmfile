@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+export PYBUILD_NAME=rpmfile
+export PYBUILD_DESTDIR=$(CURDIR)/debian/python3-rpmfile
+export PYBUILD_INSTALL_ARGS=--install-lib=/usr/lib/python3/dist-packages
+export PYBUILD_TEST_ARGS=-s tests -p 'test_subfile.py'
+export DH_ALWAYS_EXCLUDE=tests
+
+%:
+	dh $@ --buildsystem=pybuild --with=python3
