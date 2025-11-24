@@ -1,5 +1,8 @@
 rpmfile (2.1.0-1) UNRELEASED; urgency=medium
 
-  * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+  * Initial release (Closes: #1121306)
+  * Imported upstream version 2.1.0
+  * Built for internal use and preparation for Debian contribution
+  * No changes to upstream code
 
- -- Arduinum <arduinum628-trixie@unknown>  Thu, 20 Nov 2025 19:36:28 +0300
+ -- Eugene Kaddo <arduinum628@gmail.com>  Thu, 20 Nov 2025 19:36:28 +0300
